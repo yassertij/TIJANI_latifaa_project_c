@@ -29,7 +29,7 @@ y = 3;
 printf ("\nNouvelles valeurs : x =%d, y =%d\n", x, y) ;
 
 printf ("Addition : %d +%d =%d\n", x, y, addition(x, y));
-printf("puissanse :%d",puiss(x,y));
+printf("puissanse :%d",puissance(x,y));
 
 return 0;
 
