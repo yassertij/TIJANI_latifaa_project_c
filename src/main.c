@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-#include "operations.h"
+#include "../include/operations.h" 
 
 int main () {
 int x = 10, y = 5;
