@@ -5,6 +5,7 @@
 int main () {
 int x = 10, y = 5;
 
+printf("hello");
 printf (" === Calculatrice basique === \n\n");
 printf ("Valeurs initiales : x =%d, y =%d\n\n", x, y) ;
 
