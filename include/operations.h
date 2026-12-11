@@ -17,12 +17,12 @@ float division(int a, int b){
     return (float)a/b;
 }
 
-int puiss(int a , int b)
+int puissance(int base, int exposant)
 {
-    int x=a;
-    for(int i=1;i<=b;i++){
-        a*=x;
+    int resultat = 1;
+    for (int i = 0; i < exposant; i++) {
+        resultat *= base;
     }
-    return a;
+    return resultat;
 }
 #endif /* OPERATIONS_H */
