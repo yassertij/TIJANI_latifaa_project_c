@@ -17,4 +17,12 @@ float division(int a, int b){
     return (float)a/b;
 }
 
+int puiss(int a , int b)
+{
+    int x=a;
+    for(int i=1;i<=b;i++){
+        a*=x;
+    }
+    return a;
+}
 #endif /* OPERATIONS_H */
