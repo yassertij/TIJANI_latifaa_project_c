@@ -1,28 +1,50 @@
+/**
+ * @file operations.h
+ * @brief Declaration des fonctions mathematiques de base
+ */
 
 #ifndef OPERATIONS_H
 #define OPERATIONS_H
 
-int addition(int a, int b){
-    return a+b;
-}
+/**
+ * @brief Additionne deux nombres
+ * @param a Premier nombre
+ * @param b Deuxieme nombre
+ * @return Somme de a et b
+ */
+int addition(int a, int b);
 
-int soustraction(int a, int b){
-    return a-b;
-}
+/**
+ * @brief Soustrait deux nombres
+ * @param a Premier nombre
+ * @param b Deuxieme nombre
+ * @return Difference entre a et b
+ */
+int soustraction(int a, int b);
 
-int multiplication(int a, int b){
-    return a*b;
-}
-float division(int a, int b){
-    return (float)a/b;
-}
+/**
+ * @brief Multiplie deux nombres
+ * @param a Premier nombre
+ * @param b Deuxieme nombre
+ * @return Produit de a et b
+ */
+int multiplication(int a, int b);
 
-int puissance(int base, int exposant)
-{
-    int resultat = 1;
-    for (int i = 0; i < exposant; i++) {
-        resultat *= base;
-    }
-    return resultat;
-}
+/**
+ * @brief Divise deux nombres
+ * @param a Numerateur
+ * @param b Denominateur
+ * @return Resultat de la division
+ * @note Retourne 0 si b = 0
+ */
+float division(int a, int b);
+
+/**
+ * @brief Calcule base puissance exposant
+ * @param base Le nombre de base
+ * @param exposant L'exposant (positif ou nul)
+ * @return base^exposant (1 si exposant = 0)
+ */
+int puissance(int base, int exposant);
+
 #endif /* OPERATIONS_H */
