@@ -15,13 +15,8 @@ int main()
 {
     int x = 10, y = 5;
 
-<<<<<<< HEAD
-printf("=== Calculatrice de Latifaa ===\n\n");  
+printf("=== Calculatrice de Yasser et Latifaa ===\n\n");
   printf("Valeurs initiales : x = %d, y = %d\n\n", x, y);
-=======
-    printf("=== Calculatrice de Yasser ===\n\n");
-        printf("Valeurs initiales : x = %d, y = %d\n\n", x, y);
->>>>>>> 59cd0c9d46a33dc1a611e3fa8ef9151b7a52aa99
 
     // Test des operations
     printf("Addition : %d + %d = %d\n", x, y, addition(x, y));
